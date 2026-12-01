@@ -1,0 +1,19 @@
+parameters,train_ap,validation_ap,model,selected
+"{""C"": 0.25, ""class_weight"": null}",0.9218476372175096,0.9093518802101277,Logistic Regression,False
+"{""C"": 0.25, ""class_weight"": ""balanced""}",0.9383524559032637,0.920797987870058,Logistic Regression,False
+"{""C"": 1.0, ""class_weight"": null}",0.9623994388419886,0.9483259672114152,Logistic Regression,False
+"{""C"": 1.0, ""class_weight"": ""balanced""}",0.9661583322217719,0.950498357624631,Logistic Regression,False
+"{""C"": 4.0, ""class_weight"": null}",0.9899338339055894,0.9657206586998247,Logistic Regression,False
+"{""C"": 4.0, ""class_weight"": ""balanced""}",0.986076458578627,0.964640471534334,Logistic Regression,False
+"{""C"": 16.0, ""class_weight"": null}",0.9990692049380586,0.9704125163484577,Logistic Regression,False
+"{""C"": 16.0, ""class_weight"": ""balanced""}",0.9980007613983675,0.9707708849684712,Logistic Regression,True
+"{""max_depth"": null, ""min_samples_leaf"": 1}",0.9999885533100965,0.9632837780377816,Random Forest,True
+"{""max_depth"": null, ""min_samples_leaf"": 2}",0.9971987716884139,0.9584083326559312,Random Forest,False
+"{""max_depth"": 24, ""min_samples_leaf"": 1}",0.9982536276016292,0.959257472062482,Random Forest,False
+"{""max_depth"": 24, ""min_samples_leaf"": 2}",0.9924561826718965,0.9598457626102254,Random Forest,False
+"{""max_depth"": 48, ""min_samples_leaf"": 1}",0.9999167332800426,0.9628145508967918,Random Forest,False
+"{""max_depth"": 48, ""min_samples_leaf"": 2}",0.996795151772366,0.9599160692819816,Random Forest,False
+"{""best_epoch"": 17, ""dropout"": 0.0, ""epochs_run"": 21, ""units"": 32}",0.9999426699830821,0.9705040619263544,Neural Network,False
+"{""best_epoch"": 19, ""dropout"": 0.2, ""epochs_run"": 23, ""units"": 32}",0.999919293467489,0.9707136456080908,Neural Network,False
+"{""best_epoch"": 12, ""dropout"": 0.0, ""epochs_run"": 16, ""units"": 64}",0.9999076522949899,0.9699812903599618,Neural Network,False
+"{""best_epoch"": 12, ""dropout"": 0.2, ""epochs_run"": 16, ""units"": 64}",0.9998786023758479,0.9712272879154181,Neural Network,True

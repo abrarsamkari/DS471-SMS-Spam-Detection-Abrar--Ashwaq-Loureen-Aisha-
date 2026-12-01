@@ -1,0 +1,4 @@
+split,messages,ham,spam
+train,3565,3148,417
+validation,764,675,89
+test,765,675,90

@@ -1,0 +1,25 @@
+{
+  "primary_ranking_metric": "Average Precision",
+  "validation_preference": "Neural Network",
+  "thresholds": {
+    "Logistic Regression": 0.7506592567057608,
+    "Random Forest": 0.315,
+    "Neural Network": 0.4784042537212372
+  },
+  "selected_parameters": {
+    "Logistic Regression": {
+      "C": 16.0,
+      "class_weight": "balanced"
+    },
+    "Random Forest": {
+      "max_depth": null,
+      "min_samples_leaf": 1
+    },
+    "Neural Network": {
+      "best_epoch": 12,
+      "dropout": 0.2,
+      "epochs_run": 16,
+      "units": 64
+    }
+  }
+}
